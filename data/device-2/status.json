@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T18:28:12.571Z",
-  "reportedAt": "2026-12-31T18:15:00.000Z",
-  "stateOfCharge": 23,
+  "updatedAt": "2027-01-01T00:03:20.707Z",
+  "reportedAt": "2026-12-31T23:15:00.000Z",
+  "stateOfCharge": 22,
   "batteryVoltage": 3.5980000495910645,
-  "temperature": 11.505185,
-  "humidity": 56.592197,
-  "environmentReportedAt": "2026-12-31T18:15:00.000Z"
+  "temperature": 11.10891,
+  "humidity": 58.120697,
+  "environmentReportedAt": "2026-12-31T23:15:00.000Z"
 }
